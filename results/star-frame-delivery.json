@@ -1,0 +1,351 @@
+{
+  "coverage_by_target_arm": {
+    "full": {
+      "targets": 12,
+      "in_closed_range": 5,
+      "in_half_open_range": 5,
+      "slots": 48,
+      "distinct_closed_range_ordinals": 5,
+      "comparisons_with_zero_coverage": 7
+    },
+    "bounded": {
+      "targets": 12,
+      "in_closed_range": 48,
+      "in_half_open_range": 48,
+      "slots": 48,
+      "distinct_closed_range_ordinals": 46,
+      "comparisons_with_zero_coverage": 0
+    }
+  },
+  "slot_fidelity_by_unique_request": {
+    "full": {
+      "slots": 48,
+      "substitutions": 1,
+      "affected_ids": [
+        "Feasibility_T2_400"
+      ]
+    },
+    "bounded": {
+      "slots": 48,
+      "substitutions": 2,
+      "affected_ids": [
+        "Interaction_T1_3790",
+        "Interaction_T1_4526"
+      ]
+    }
+  },
+  "comparisons": [
+    {
+      "arm": "full",
+      "question_id": "Interaction_T2_1017",
+      "source": "98W87.mp4",
+      "target_window": [
+        10.2,
+        15.4
+      ],
+      "closed_pts_coverage": 0,
+      "half_open_pts_coverage": 0,
+      "distinct_in_window_ordinals": 0,
+      "duplicated_slots": 0
+    },
+    {
+      "arm": "bounded",
+      "question_id": "Interaction_T2_1017",
+      "source": "98W87.mp4",
+      "target_window": [
+        10.2,
+        15.4
+      ],
+      "closed_pts_coverage": 4,
+      "half_open_pts_coverage": 4,
+      "distinct_in_window_ordinals": 4,
+      "duplicated_slots": 0
+    },
+    {
+      "arm": "full",
+      "question_id": "Interaction_T1_1951",
+      "source": "HXUI5.mp4",
+      "target_window": [
+        34.0,
+        39.0
+      ],
+      "closed_pts_coverage": 0,
+      "half_open_pts_coverage": 0,
+      "distinct_in_window_ordinals": 0,
+      "duplicated_slots": 0
+    },
+    {
+      "arm": "bounded",
+      "question_id": "Interaction_T1_1951",
+      "source": "HXUI5.mp4",
+      "target_window": [
+        34.0,
+        39.0
+      ],
+      "closed_pts_coverage": 4,
+      "half_open_pts_coverage": 4,
+      "distinct_in_window_ordinals": 4,
+      "duplicated_slots": 0
+    },
+    {
+      "arm": "full",
+      "question_id": "Interaction_T2_3052",
+      "source": "JBJGX.mp4",
+      "target_window": [
+        12.3,
+        19.9
+      ],
+      "closed_pts_coverage": 0,
+      "half_open_pts_coverage": 0,
+      "distinct_in_window_ordinals": 0,
+      "duplicated_slots": 0
+    },
+    {
+      "arm": "bounded",
+      "question_id": "Interaction_T2_3052",
+      "source": "JBJGX.mp4",
+      "target_window": [
+        12.3,
+        19.9
+      ],
+      "closed_pts_coverage": 4,
+      "half_open_pts_coverage": 4,
+      "distinct_in_window_ordinals": 4,
+      "duplicated_slots": 0
+    },
+    {
+      "arm": "full",
+      "question_id": "Interaction_T1_4528",
+      "source": "TOOYI.mp4",
+      "target_window": [
+        1.6,
+        7.4
+      ],
+      "closed_pts_coverage": 0,
+      "half_open_pts_coverage": 0,
+      "distinct_in_window_ordinals": 0,
+      "duplicated_slots": 0
+    },
+    {
+      "arm": "bounded",
+      "question_id": "Interaction_T1_4528",
+      "source": "TOOYI.mp4",
+      "target_window": [
+        1.6,
+        7.4
+      ],
+      "closed_pts_coverage": 4,
+      "half_open_pts_coverage": 4,
+      "distinct_in_window_ordinals": 4,
+      "duplicated_slots": 0
+    },
+    {
+      "arm": "full",
+      "question_id": "Interaction_T2_3053",
+      "source": "JBJGX.mp4",
+      "target_window": [
+        24.6,
+        31.5
+      ],
+      "closed_pts_coverage": 0,
+      "half_open_pts_coverage": 0,
+      "distinct_in_window_ordinals": 0,
+      "duplicated_slots": 0
+    },
+    {
+      "arm": "bounded",
+      "question_id": "Interaction_T2_3053",
+      "source": "JBJGX.mp4",
+      "target_window": [
+        24.6,
+        31.5
+      ],
+      "closed_pts_coverage": 4,
+      "half_open_pts_coverage": 4,
+      "distinct_in_window_ordinals": 4,
+      "duplicated_slots": 0
+    },
+    {
+      "arm": "full",
+      "question_id": "Feasibility_T2_400",
+      "source": "DWHPO.mp4",
+      "target_window": [
+        15.7,
+        21.3
+      ],
+      "closed_pts_coverage": 1,
+      "half_open_pts_coverage": 1,
+      "distinct_in_window_ordinals": 1,
+      "duplicated_slots": 1
+    },
+    {
+      "arm": "bounded",
+      "question_id": "Feasibility_T2_400",
+      "source": "DWHPO.mp4",
+      "target_window": [
+        15.7,
+        21.3
+      ],
+      "closed_pts_coverage": 4,
+      "half_open_pts_coverage": 4,
+      "distinct_in_window_ordinals": 4,
+      "duplicated_slots": 0
+    },
+    {
+      "arm": "full",
+      "question_id": "Interaction_T2_1018",
+      "source": "98W87.mp4",
+      "target_window": [
+        21.3,
+        27.0
+      ],
+      "closed_pts_coverage": 1,
+      "half_open_pts_coverage": 1,
+      "distinct_in_window_ordinals": 1,
+      "duplicated_slots": 0
+    },
+    {
+      "arm": "bounded",
+      "question_id": "Interaction_T2_1018",
+      "source": "98W87.mp4",
+      "target_window": [
+        21.3,
+        27.0
+      ],
+      "closed_pts_coverage": 4,
+      "half_open_pts_coverage": 4,
+      "distinct_in_window_ordinals": 4,
+      "duplicated_slots": 0
+    },
+    {
+      "arm": "full",
+      "question_id": "Feasibility_T2_402",
+      "source": "DWHPO.mp4",
+      "target_window": [
+        3.9,
+        8.8
+      ],
+      "closed_pts_coverage": 0,
+      "half_open_pts_coverage": 0,
+      "distinct_in_window_ordinals": 0,
+      "duplicated_slots": 0
+    },
+    {
+      "arm": "bounded",
+      "question_id": "Feasibility_T2_402",
+      "source": "DWHPO.mp4",
+      "target_window": [
+        3.9,
+        8.8
+      ],
+      "closed_pts_coverage": 4,
+      "half_open_pts_coverage": 4,
+      "distinct_in_window_ordinals": 4,
+      "duplicated_slots": 0
+    },
+    {
+      "arm": "full",
+      "question_id": "Interaction_T1_3792",
+      "source": "AZFKK.mp4",
+      "target_window": [
+        1.3,
+        7.6
+      ],
+      "closed_pts_coverage": 0,
+      "half_open_pts_coverage": 0,
+      "distinct_in_window_ordinals": 0,
+      "duplicated_slots": 0
+    },
+    {
+      "arm": "bounded",
+      "question_id": "Interaction_T1_3792",
+      "source": "AZFKK.mp4",
+      "target_window": [
+        1.3,
+        7.6
+      ],
+      "closed_pts_coverage": 4,
+      "half_open_pts_coverage": 4,
+      "distinct_in_window_ordinals": 4,
+      "duplicated_slots": 0
+    },
+    {
+      "arm": "full",
+      "question_id": "Interaction_T1_3790",
+      "source": "AZFKK.mp4",
+      "target_window": [
+        9.8,
+        16.1
+      ],
+      "closed_pts_coverage": 1,
+      "half_open_pts_coverage": 1,
+      "distinct_in_window_ordinals": 1,
+      "duplicated_slots": 0
+    },
+    {
+      "arm": "bounded",
+      "question_id": "Interaction_T1_3790",
+      "source": "AZFKK.mp4",
+      "target_window": [
+        9.8,
+        16.1
+      ],
+      "closed_pts_coverage": 4,
+      "half_open_pts_coverage": 4,
+      "distinct_in_window_ordinals": 3,
+      "duplicated_slots": 1
+    },
+    {
+      "arm": "full",
+      "question_id": "Interaction_T1_4526",
+      "source": "TOOYI.mp4",
+      "target_window": [
+        16.7,
+        25.0
+      ],
+      "closed_pts_coverage": 1,
+      "half_open_pts_coverage": 1,
+      "distinct_in_window_ordinals": 1,
+      "duplicated_slots": 0
+    },
+    {
+      "arm": "bounded",
+      "question_id": "Interaction_T1_4526",
+      "source": "TOOYI.mp4",
+      "target_window": [
+        16.7,
+        25.0
+      ],
+      "closed_pts_coverage": 4,
+      "half_open_pts_coverage": 4,
+      "distinct_in_window_ordinals": 3,
+      "duplicated_slots": 1
+    },
+    {
+      "arm": "full",
+      "question_id": "Interaction_T1_1952",
+      "source": "HXUI5.mp4",
+      "target_window": [
+        11.9,
+        18.3
+      ],
+      "closed_pts_coverage": 1,
+      "half_open_pts_coverage": 1,
+      "distinct_in_window_ordinals": 1,
+      "duplicated_slots": 0
+    },
+    {
+      "arm": "bounded",
+      "question_id": "Interaction_T1_1952",
+      "source": "HXUI5.mp4",
+      "target_window": [
+        11.9,
+        18.3
+      ],
+      "closed_pts_coverage": 4,
+      "half_open_pts_coverage": 4,
+      "distinct_in_window_ordinals": 4,
+      "duplicated_slots": 0
+    }
+  ]
+}

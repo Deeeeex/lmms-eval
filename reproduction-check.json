@@ -1,0 +1,13 @@
+{
+  "no_inference": true,
+  "annotations_and_media": "Pinned source bytes reused from local public-data cache; fresh task configs, decodes, frame traces and payload files rebuilt in an independent working directory.",
+  "verified_parent_videos": 14,
+  "paired_rows": 50,
+  "ordered_rgb_slots": 200,
+  "unique_lossless_pngs": 160,
+  "requests_sha256": "6c0f91996fe58295aa63a6769cdc7f3bc66793adaedeb483fb862d3f4b908a08",
+  "sdk_baseline_emitted": 500,
+  "sdk_baseline_unique": 494,
+  "sdk_patched_emitted": 0,
+  "sdk_patched_rejected": 500
+}

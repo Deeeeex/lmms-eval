@@ -1,0 +1,458 @@
+{
+  "coverage_by_target_arm": {
+    "full": {
+      "targets": 16,
+      "in_closed_range": 15,
+      "in_half_open_range": 15,
+      "slots": 64,
+      "distinct_closed_range_ordinals": 14,
+      "comparisons_with_zero_coverage": 4
+    },
+    "bounded": {
+      "targets": 16,
+      "in_closed_range": 64,
+      "in_half_open_range": 63,
+      "slots": 64,
+      "distinct_closed_range_ordinals": 59,
+      "comparisons_with_zero_coverage": 0
+    }
+  },
+  "slot_fidelity_by_unique_request": {
+    "full": {
+      "slots": 32,
+      "substitutions": 1,
+      "affected_ids": [
+        "KOVTR_24"
+      ]
+    },
+    "bounded": {
+      "slots": 64,
+      "substitutions": 5,
+      "affected_ids": [
+        "JVLAZ_65",
+        "9JZO2_34",
+        "NBSPH_103",
+        "6ZWSU_143",
+        "6ZWSU_145"
+      ]
+    }
+  },
+  "comparisons": [
+    {
+      "arm": "full",
+      "question_id": "JVLAZ_63",
+      "source": "JVLAZ.mp4",
+      "target_window": [
+        9.296875,
+        18.0
+      ],
+      "closed_pts_coverage": 1,
+      "half_open_pts_coverage": 1,
+      "distinct_in_window_ordinals": 1,
+      "duplicated_slots": 0
+    },
+    {
+      "arm": "full",
+      "question_id": "JVLAZ_65",
+      "source": "JVLAZ.mp4",
+      "target_window": [
+        19.40625,
+        29.5
+      ],
+      "closed_pts_coverage": 1,
+      "half_open_pts_coverage": 1,
+      "distinct_in_window_ordinals": 1,
+      "duplicated_slots": 0
+    },
+    {
+      "arm": "bounded",
+      "question_id": "JVLAZ_63",
+      "source": "JVLAZ.mp4",
+      "target_window": [
+        9.296875,
+        18.0
+      ],
+      "closed_pts_coverage": 4,
+      "half_open_pts_coverage": 3,
+      "distinct_in_window_ordinals": 4,
+      "duplicated_slots": 0
+    },
+    {
+      "arm": "bounded",
+      "question_id": "JVLAZ_65",
+      "source": "JVLAZ.mp4",
+      "target_window": [
+        19.40625,
+        29.5
+      ],
+      "closed_pts_coverage": 4,
+      "half_open_pts_coverage": 4,
+      "distinct_in_window_ordinals": 3,
+      "duplicated_slots": 1
+    },
+    {
+      "arm": "full",
+      "question_id": "9JZO2_35",
+      "source": "9JZO2.mp4",
+      "target_window": [
+        0.0,
+        9.8984375
+      ],
+      "closed_pts_coverage": 1,
+      "half_open_pts_coverage": 1,
+      "distinct_in_window_ordinals": 1,
+      "duplicated_slots": 0
+    },
+    {
+      "arm": "full",
+      "question_id": "9JZO2_34",
+      "source": "9JZO2.mp4",
+      "target_window": [
+        26.09375,
+        36.0
+      ],
+      "closed_pts_coverage": 1,
+      "half_open_pts_coverage": 1,
+      "distinct_in_window_ordinals": 1,
+      "duplicated_slots": 0
+    },
+    {
+      "arm": "bounded",
+      "question_id": "9JZO2_35",
+      "source": "9JZO2.mp4",
+      "target_window": [
+        0.0,
+        9.8984375
+      ],
+      "closed_pts_coverage": 4,
+      "half_open_pts_coverage": 4,
+      "distinct_in_window_ordinals": 4,
+      "duplicated_slots": 0
+    },
+    {
+      "arm": "bounded",
+      "question_id": "9JZO2_34",
+      "source": "9JZO2.mp4",
+      "target_window": [
+        26.09375,
+        36.0
+      ],
+      "closed_pts_coverage": 4,
+      "half_open_pts_coverage": 4,
+      "distinct_in_window_ordinals": 3,
+      "duplicated_slots": 1
+    },
+    {
+      "arm": "full",
+      "question_id": "XE19C_115",
+      "source": "XE19C.mp4",
+      "target_window": [
+        0.89990234375,
+        8.5
+      ],
+      "closed_pts_coverage": 0,
+      "half_open_pts_coverage": 0,
+      "distinct_in_window_ordinals": 0,
+      "duplicated_slots": 0
+    },
+    {
+      "arm": "full",
+      "question_id": "XE19C_116",
+      "source": "XE19C.mp4",
+      "target_window": [
+        24.59375,
+        31.0
+      ],
+      "closed_pts_coverage": 1,
+      "half_open_pts_coverage": 1,
+      "distinct_in_window_ordinals": 1,
+      "duplicated_slots": 0
+    },
+    {
+      "arm": "bounded",
+      "question_id": "XE19C_115",
+      "source": "XE19C.mp4",
+      "target_window": [
+        0.89990234375,
+        8.5
+      ],
+      "closed_pts_coverage": 4,
+      "half_open_pts_coverage": 4,
+      "distinct_in_window_ordinals": 4,
+      "duplicated_slots": 0
+    },
+    {
+      "arm": "bounded",
+      "question_id": "XE19C_116",
+      "source": "XE19C.mp4",
+      "target_window": [
+        24.59375,
+        31.0
+      ],
+      "closed_pts_coverage": 4,
+      "half_open_pts_coverage": 4,
+      "distinct_in_window_ordinals": 4,
+      "duplicated_slots": 0
+    },
+    {
+      "arm": "full",
+      "question_id": "5NV2Z_28",
+      "source": "5NV2Z.mp4",
+      "target_window": [
+        5.1015625,
+        10.203125
+      ],
+      "closed_pts_coverage": 1,
+      "half_open_pts_coverage": 1,
+      "distinct_in_window_ordinals": 1,
+      "duplicated_slots": 0
+    },
+    {
+      "arm": "full",
+      "question_id": "5NV2Z_29",
+      "source": "5NV2Z.mp4",
+      "target_window": [
+        13.203125,
+        23.0
+      ],
+      "closed_pts_coverage": 2,
+      "half_open_pts_coverage": 2,
+      "distinct_in_window_ordinals": 2,
+      "duplicated_slots": 0
+    },
+    {
+      "arm": "bounded",
+      "question_id": "5NV2Z_28",
+      "source": "5NV2Z.mp4",
+      "target_window": [
+        5.1015625,
+        10.203125
+      ],
+      "closed_pts_coverage": 4,
+      "half_open_pts_coverage": 4,
+      "distinct_in_window_ordinals": 4,
+      "duplicated_slots": 0
+    },
+    {
+      "arm": "bounded",
+      "question_id": "5NV2Z_29",
+      "source": "5NV2Z.mp4",
+      "target_window": [
+        13.203125,
+        23.0
+      ],
+      "closed_pts_coverage": 4,
+      "half_open_pts_coverage": 4,
+      "distinct_in_window_ordinals": 4,
+      "duplicated_slots": 0
+    },
+    {
+      "arm": "full",
+      "question_id": "NBSPH_103",
+      "source": "NBSPH.mp4",
+      "target_window": [
+        11.703125,
+        17.796875
+      ],
+      "closed_pts_coverage": 0,
+      "half_open_pts_coverage": 0,
+      "distinct_in_window_ordinals": 0,
+      "duplicated_slots": 0
+    },
+    {
+      "arm": "full",
+      "question_id": "NBSPH_102",
+      "source": "NBSPH.mp4",
+      "target_window": [
+        26.796875,
+        32.0
+      ],
+      "closed_pts_coverage": 1,
+      "half_open_pts_coverage": 1,
+      "distinct_in_window_ordinals": 1,
+      "duplicated_slots": 0
+    },
+    {
+      "arm": "bounded",
+      "question_id": "NBSPH_103",
+      "source": "NBSPH.mp4",
+      "target_window": [
+        11.703125,
+        17.796875
+      ],
+      "closed_pts_coverage": 4,
+      "half_open_pts_coverage": 4,
+      "distinct_in_window_ordinals": 3,
+      "duplicated_slots": 1
+    },
+    {
+      "arm": "bounded",
+      "question_id": "NBSPH_102",
+      "source": "NBSPH.mp4",
+      "target_window": [
+        26.796875,
+        32.0
+      ],
+      "closed_pts_coverage": 4,
+      "half_open_pts_coverage": 4,
+      "distinct_in_window_ordinals": 4,
+      "duplicated_slots": 0
+    },
+    {
+      "arm": "full",
+      "question_id": "KOVTR_24",
+      "source": "KOVTR.mp4",
+      "target_window": [
+        10.203125,
+        19.796875
+      ],
+      "closed_pts_coverage": 2,
+      "half_open_pts_coverage": 2,
+      "distinct_in_window_ordinals": 1,
+      "duplicated_slots": 1
+    },
+    {
+      "arm": "full",
+      "question_id": "KOVTR_26",
+      "source": "KOVTR.mp4",
+      "target_window": [
+        28.40625,
+        35.0
+      ],
+      "closed_pts_coverage": 0,
+      "half_open_pts_coverage": 0,
+      "distinct_in_window_ordinals": 0,
+      "duplicated_slots": 1
+    },
+    {
+      "arm": "bounded",
+      "question_id": "KOVTR_24",
+      "source": "KOVTR.mp4",
+      "target_window": [
+        10.203125,
+        19.796875
+      ],
+      "closed_pts_coverage": 4,
+      "half_open_pts_coverage": 4,
+      "distinct_in_window_ordinals": 4,
+      "duplicated_slots": 0
+    },
+    {
+      "arm": "bounded",
+      "question_id": "KOVTR_26",
+      "source": "KOVTR.mp4",
+      "target_window": [
+        28.40625,
+        35.0
+      ],
+      "closed_pts_coverage": 4,
+      "half_open_pts_coverage": 4,
+      "distinct_in_window_ordinals": 4,
+      "duplicated_slots": 0
+    },
+    {
+      "arm": "full",
+      "question_id": "6ZWSU_143",
+      "source": "6ZWSU.mp4",
+      "target_window": [
+        1.400390625,
+        7.19921875
+      ],
+      "closed_pts_coverage": 0,
+      "half_open_pts_coverage": 0,
+      "distinct_in_window_ordinals": 0,
+      "duplicated_slots": 0
+    },
+    {
+      "arm": "full",
+      "question_id": "6ZWSU_145",
+      "source": "6ZWSU.mp4",
+      "target_window": [
+        16.203125,
+        21.796875
+      ],
+      "closed_pts_coverage": 1,
+      "half_open_pts_coverage": 1,
+      "distinct_in_window_ordinals": 1,
+      "duplicated_slots": 0
+    },
+    {
+      "arm": "bounded",
+      "question_id": "6ZWSU_143",
+      "source": "6ZWSU.mp4",
+      "target_window": [
+        1.400390625,
+        7.19921875
+      ],
+      "closed_pts_coverage": 4,
+      "half_open_pts_coverage": 4,
+      "distinct_in_window_ordinals": 3,
+      "duplicated_slots": 1
+    },
+    {
+      "arm": "bounded",
+      "question_id": "6ZWSU_145",
+      "source": "6ZWSU.mp4",
+      "target_window": [
+        16.203125,
+        21.796875
+      ],
+      "closed_pts_coverage": 4,
+      "half_open_pts_coverage": 4,
+      "distinct_in_window_ordinals": 3,
+      "duplicated_slots": 1
+    },
+    {
+      "arm": "full",
+      "question_id": "V0ZD9_150",
+      "source": "V0ZD9.mp4",
+      "target_window": [
+        0.5,
+        16.0
+      ],
+      "closed_pts_coverage": 1,
+      "half_open_pts_coverage": 1,
+      "distinct_in_window_ordinals": 1,
+      "duplicated_slots": 0
+    },
+    {
+      "arm": "full",
+      "question_id": "V0ZD9_151",
+      "source": "V0ZD9.mp4",
+      "target_window": [
+        23.203125,
+        39.0
+      ],
+      "closed_pts_coverage": 2,
+      "half_open_pts_coverage": 2,
+      "distinct_in_window_ordinals": 2,
+      "duplicated_slots": 0
+    },
+    {
+      "arm": "bounded",
+      "question_id": "V0ZD9_150",
+      "source": "V0ZD9.mp4",
+      "target_window": [
+        0.5,
+        16.0
+      ],
+      "closed_pts_coverage": 4,
+      "half_open_pts_coverage": 4,
+      "distinct_in_window_ordinals": 4,
+      "duplicated_slots": 0
+    },
+    {
+      "arm": "bounded",
+      "question_id": "V0ZD9_151",
+      "source": "V0ZD9.mp4",
+      "target_window": [
+        23.203125,
+        39.0
+      ],
+      "closed_pts_coverage": 4,
+      "half_open_pts_coverage": 4,
+      "distinct_in_window_ordinals": 4,
+      "duplicated_slots": 0
+    }
+  ]
+}

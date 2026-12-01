@@ -1,0 +1,48 @@
+{
+  "scope": "Identical payloads produce one shared output, or the same output distribution in expectation. The optimistic bound concerns lmms-eval ANLS, not the paper judge or an observed model.",
+  "groups": [
+    {
+      "rows_zero_based": [
+        350,
+        384,
+        385
+      ],
+      "upper_sum_fraction": "1469/740",
+      "upper_group_mean": 0.6617117117117117,
+      "achieved_sum_by_best_single_reference": 1.0
+    },
+    {
+      "rows_zero_based": [
+        355,
+        359,
+        360
+      ],
+      "upper_sum_fraction": "164/79",
+      "upper_group_mean": 0.6919831223628692,
+      "achieved_sum_by_best_single_reference": 1.0
+    },
+    {
+      "rows_zero_based": [
+        386,
+        387
+      ],
+      "upper_sum_fraction": "145/122",
+      "upper_group_mean": 0.5942622950819673,
+      "achieved_sum_by_best_single_reference": 1.0
+    },
+    {
+      "rows_zero_based": [
+        388,
+        389
+      ],
+      "upper_sum_fraction": "80/51",
+      "upper_group_mean": 0.7843137254901961,
+      "achieved_sum_by_best_single_reference": 1.5319148936170213
+    }
+  ],
+  "collision_rows": 10,
+  "perfect_ANLS_rows_at_most": 4,
+  "upper_mean_on_collision_rows": 0.6818236543368069,
+  "upper_mean_on_all_500_assuming_perfect_elsewhere": 0.9936364730867362,
+  "upper_sum_on_collision_rows_fraction": "1240026271/181869060"
+}

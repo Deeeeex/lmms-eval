@@ -1,0 +1,140 @@
+{
+  "charades": {
+    "questions": 16,
+    "parents": 8,
+    "strict": {
+      "whole": {
+        "correct": 7,
+        "invalid": 2
+      },
+      "window": {
+        "correct": 7,
+        "invalid": 7
+      },
+      "gained": 3,
+      "lost": 3,
+      "parents_improved": 2,
+      "parents_tied": 4,
+      "parents_worse": 2,
+      "parents_with_both_right": {
+        "whole": 0,
+        "window": 2
+      }
+    },
+    "explicit_option": {
+      "whole": {
+        "correct": 8,
+        "invalid": 0
+      },
+      "window": {
+        "correct": 11,
+        "invalid": 0
+      },
+      "gained": 3,
+      "lost": 0,
+      "parents_improved": 3,
+      "parents_tied": 5,
+      "parents_worse": 0,
+      "parents_with_both_right": {
+        "whole": 0,
+        "window": 3
+      }
+    },
+    "stock_mean_ANLS": {
+      "whole": 0.4375,
+      "window": 0.4375
+    }
+  },
+  "star_native_order": {
+    "questions": 12,
+    "parents": 6,
+    "strict": {
+      "whole": {
+        "correct": 1,
+        "invalid": 11
+      },
+      "window": {
+        "correct": 1,
+        "invalid": 11
+      },
+      "gained": 1,
+      "lost": 1,
+      "parents_improved": 1,
+      "parents_tied": 4,
+      "parents_worse": 1,
+      "parents_with_both_right": {
+        "whole": 0,
+        "window": 0
+      }
+    },
+    "explicit_option": {
+      "whole": {
+        "correct": 1,
+        "invalid": 8
+      },
+      "window": {
+        "correct": 4,
+        "invalid": 6
+      },
+      "gained": 3,
+      "lost": 0,
+      "parents_improved": 3,
+      "parents_tied": 3,
+      "parents_worse": 0,
+      "parents_with_both_right": {
+        "whole": 0,
+        "window": 1
+      }
+    },
+    "stock_mean_ANLS": {
+      "whole": 0.08333333333333333,
+      "window": 0.08333333333333333
+    }
+  },
+  "star_fixed_order_supplement": {
+    "questions": 4,
+    "parents": 2,
+    "strict": {
+      "whole": {
+        "correct": 0,
+        "invalid": 4
+      },
+      "window": {
+        "correct": 0,
+        "invalid": 4
+      },
+      "gained": 0,
+      "lost": 0,
+      "parents_improved": 0,
+      "parents_tied": 2,
+      "parents_worse": 0,
+      "parents_with_both_right": {
+        "whole": 0,
+        "window": 0
+      }
+    },
+    "explicit_option": {
+      "whole": {
+        "correct": 0,
+        "invalid": 4
+      },
+      "window": {
+        "correct": 0,
+        "invalid": 4
+      },
+      "gained": 0,
+      "lost": 0,
+      "parents_improved": 0,
+      "parents_tied": 2,
+      "parents_worse": 0,
+      "parents_with_both_right": {
+        "whole": 0,
+        "window": 0
+      }
+    },
+    "stock_mean_ANLS": {
+      "whole": 0.0,
+      "window": 0.0
+    }
+  }
+}

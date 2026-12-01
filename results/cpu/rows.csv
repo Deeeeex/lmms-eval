@@ -1,0 +1,41 @@
+panel,source,qid,gold,window_row,whole_row,whole_text,whole_strict,whole_explicit_option,whole_ANLS,window_text,window_strict,window_explicit_option,window_ANLS
+charades,KOVTR.mp4,KOVTR_24,A,0,0,A,A,A,1.0,A,A,A,1.0
+charades,KOVTR.mp4,KOVTR_26,B,1,0,A,A,A,0.0,A. person they stand up.,,A,0.0
+charades,5NV2Z.mp4,5NV2Z_28,B,2,1,A,A,A,0.0,B,B,B,1.0
+charades,5NV2Z.mp4,5NV2Z_29,A,3,1,A,A,A,1.0,A,A,A,1.0
+charades,9JZO2.mp4,9JZO2_35,A,4,2,A,A,A,1.0,A. person holding a glass cup.,,A,0.0
+charades,9JZO2.mp4,9JZO2_34,B,5,2,A,A,A,0.0,A,A,A,0.0
+charades,JVLAZ.mp4,JVLAZ_63,B,6,3,A. person drinks water from a cup,,A,0.0,A,A,A,0.0
+charades,JVLAZ.mp4,JVLAZ_65,A,7,3,A. person drinks water from a cup,,A,0.0,A. person drinks water from a cup,,A,0.0
+charades,NBSPH.mp4,NBSPH_103,A,8,4,A,A,A,1.0,A. person takes a towel from a,,A,0.0
+charades,NBSPH.mp4,NBSPH_102,B,9,4,A,A,A,0.0,B,B,B,1.0
+charades,XE19C.mp4,XE19C_115,B,10,5,A,A,A,0.0,B,B,B,1.0
+charades,XE19C.mp4,XE19C_116,A,11,5,A,A,A,1.0,A,A,A,1.0
+charades,6ZWSU.mp4,6ZWSU_143,A,12,6,A,A,A,1.0,A,A,A,1.0
+charades,6ZWSU.mp4,6ZWSU_145,B,13,6,A,A,A,0.0,A. person puts the books down.,,A,0.0
+charades,V0ZD9.mp4,V0ZD9_150,B,14,7,A,A,A,0.0,A. person putting on clothes in a,,A,0.0
+charades,V0ZD9.mp4,V0ZD9_151,A,15,7,A,A,A,1.0,A. person putting on clothes in a,,A,0.0
+star_native_order,JBJGX.mp4,Interaction_T2_3052,C,0,0,The person in the images is seen interacting,,,0.0,"In the first image, the person is",,,0.0
+star_native_order,JBJGX.mp4,Interaction_T2_3053,A,1,1,The person in the images is seen interacting,,,0.0,"In the first image, the person is",,,0.0
+star_native_order,98W87.mp4,Interaction_T2_1017,C,2,2,"In the first image, a sandwich is",,,0.0,"In the first image, the person is",,,0.0
+star_native_order,98W87.mp4,Interaction_T2_1018,A,3,3,"In the first image, a sandwich is",,,0.0,"In the first image, the person is",,,0.0
+star_native_order,TOOYI.mp4,Interaction_T1_4528,B,4,4,"D. The box.
+
+In the",,D,0.0,"D. The box.
+
+In the",,D,0.0
+star_native_order,TOOYI.mp4,Interaction_T1_4526,D,5,5,The person in the images is seen holding,,,0.0,D,D,D,1.0
+star_native_order,HXUI5.mp4,Interaction_T1_1952,D,6,6,The person in the images is interacting with,,,0.0,The person in the images is holding and,,,0.0
+star_native_order,HXUI5.mp4,Interaction_T1_1951,A,7,7,D. The blanket.,,D,0.0,A. The phone/camera.,,A,0.0
+star_native_order,DWHPO.mp4,Feasibility_T2_402,B,8,8,"Looking at the images, we can observe",,,0.0,"In the first image, the person on",,,0.0
+star_native_order,DWHPO.mp4,Feasibility_T2_400,D,9,9,"Looking at the images, we can observe",,,0.0,C. Hold the phone/camera.,,C,0.0
+star_native_order,AZFKK.mp4,Interaction_T1_3792,B,10,10,"C. The book.
+
+In the",,C,0.0,"B. The box.
+
+In the",,B,0.0
+star_native_order,AZFKK.mp4,Interaction_T1_3790,D,11,11,D,D,D,1.0,D. The paper/notebook.,,D,0.0
+star_fixed_order_supplement,JBJGX.mp4,Interaction_T2_3052,C,0,0,The person in the images is seen interacting,,,0.0,"In the first image, the person is",,,0.0
+star_fixed_order_supplement,JBJGX.mp4,Interaction_T2_3053,A,0,0,The person in the images is seen interacting,,,0.0,"In the first image, the person is",,,0.0
+star_fixed_order_supplement,98W87.mp4,Interaction_T2_1017,C,2,2,"In the first image, a sandwich is",,,0.0,"In the first image, the person is",,,0.0
+star_fixed_order_supplement,98W87.mp4,Interaction_T2_1018,B,1,2,"In the first image, a sandwich is",,,0.0,"In the first image, the person is",,,0.0
