@@ -1,0 +1,283 @@
+{
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "model_version_recorded": "643fa78f70fc5f7c445f6deedf27338629e464ea",
+  "matches_hf_checkpoint": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+  "device": "NVIDIA A10",
+  "dtype": "bfloat16",
+  "matched_weight_files": 5,
+  "all_weight_bytes": 16584414560,
+  "manifest_sha256": "6c0f91996fe58295aa63a6769cdc7f3bc66793adaedeb483fb862d3f4b908a08",
+  "prediction_file_sha256": "634e0a9cafd852aa7b11bd957379cd55ddd538bb95525a5958f692c4bd18e3e8",
+  "predictions_verified": 50,
+  "tokenizer_decodes_verified": 50,
+  "tensor_receipts": 50,
+  "calls_by_task": {
+    "charades_paired_bounded": 16,
+    "charades_paired_full_unique": 8,
+    "star_paired_bounded": 12,
+    "star_paired_full": 12,
+    "star_option_order_bounded": 2
+  },
+  "paired_equal_counts": {
+    "same_token_count": 28,
+    "same_rgb_sequence": 0,
+    "same_input_ids": 28,
+    "same_attention_mask": 28,
+    "same_image_grid_thw": 28,
+    "same_pixel_values": 0
+  },
+  "pairs": [
+    {
+      "qid": "KOVTR_24",
+      "same_token_count": true,
+      "same_rgb_sequence": false,
+      "same_input_ids": true,
+      "same_attention_mask": true,
+      "same_image_grid_thw": true,
+      "same_pixel_values": false
+    },
+    {
+      "qid": "KOVTR_26",
+      "same_token_count": true,
+      "same_rgb_sequence": false,
+      "same_input_ids": true,
+      "same_attention_mask": true,
+      "same_image_grid_thw": true,
+      "same_pixel_values": false
+    },
+    {
+      "qid": "5NV2Z_28",
+      "same_token_count": true,
+      "same_rgb_sequence": false,
+      "same_input_ids": true,
+      "same_attention_mask": true,
+      "same_image_grid_thw": true,
+      "same_pixel_values": false
+    },
+    {
+      "qid": "5NV2Z_29",
+      "same_token_count": true,
+      "same_rgb_sequence": false,
+      "same_input_ids": true,
+      "same_attention_mask": true,
+      "same_image_grid_thw": true,
+      "same_pixel_values": false
+    },
+    {
+      "qid": "9JZO2_35",
+      "same_token_count": true,
+      "same_rgb_sequence": false,
+      "same_input_ids": true,
+      "same_attention_mask": true,
+      "same_image_grid_thw": true,
+      "same_pixel_values": false
+    },
+    {
+      "qid": "9JZO2_34",
+      "same_token_count": true,
+      "same_rgb_sequence": false,
+      "same_input_ids": true,
+      "same_attention_mask": true,
+      "same_image_grid_thw": true,
+      "same_pixel_values": false
+    },
+    {
+      "qid": "JVLAZ_63",
+      "same_token_count": true,
+      "same_rgb_sequence": false,
+      "same_input_ids": true,
+      "same_attention_mask": true,
+      "same_image_grid_thw": true,
+      "same_pixel_values": false
+    },
+    {
+      "qid": "JVLAZ_65",
+      "same_token_count": true,
+      "same_rgb_sequence": false,
+      "same_input_ids": true,
+      "same_attention_mask": true,
+      "same_image_grid_thw": true,
+      "same_pixel_values": false
+    },
+    {
+      "qid": "NBSPH_103",
+      "same_token_count": true,
+      "same_rgb_sequence": false,
+      "same_input_ids": true,
+      "same_attention_mask": true,
+      "same_image_grid_thw": true,
+      "same_pixel_values": false
+    },
+    {
+      "qid": "NBSPH_102",
+      "same_token_count": true,
+      "same_rgb_sequence": false,
+      "same_input_ids": true,
+      "same_attention_mask": true,
+      "same_image_grid_thw": true,
+      "same_pixel_values": false
+    },
+    {
+      "qid": "XE19C_115",
+      "same_token_count": true,
+      "same_rgb_sequence": false,
+      "same_input_ids": true,
+      "same_attention_mask": true,
+      "same_image_grid_thw": true,
+      "same_pixel_values": false
+    },
+    {
+      "qid": "XE19C_116",
+      "same_token_count": true,
+      "same_rgb_sequence": false,
+      "same_input_ids": true,
+      "same_attention_mask": true,
+      "same_image_grid_thw": true,
+      "same_pixel_values": false
+    },
+    {
+      "qid": "6ZWSU_143",
+      "same_token_count": true,
+      "same_rgb_sequence": false,
+      "same_input_ids": true,
+      "same_attention_mask": true,
+      "same_image_grid_thw": true,
+      "same_pixel_values": false
+    },
+    {
+      "qid": "6ZWSU_145",
+      "same_token_count": true,
+      "same_rgb_sequence": false,
+      "same_input_ids": true,
+      "same_attention_mask": true,
+      "same_image_grid_thw": true,
+      "same_pixel_values": false
+    },
+    {
+      "qid": "V0ZD9_150",
+      "same_token_count": true,
+      "same_rgb_sequence": false,
+      "same_input_ids": true,
+      "same_attention_mask": true,
+      "same_image_grid_thw": true,
+      "same_pixel_values": false
+    },
+    {
+      "qid": "V0ZD9_151",
+      "same_token_count": true,
+      "same_rgb_sequence": false,
+      "same_input_ids": true,
+      "same_attention_mask": true,
+      "same_image_grid_thw": true,
+      "same_pixel_values": false
+    },
+    {
+      "qid": "Interaction_T2_3052",
+      "same_token_count": true,
+      "same_rgb_sequence": false,
+      "same_input_ids": true,
+      "same_attention_mask": true,
+      "same_image_grid_thw": true,
+      "same_pixel_values": false
+    },
+    {
+      "qid": "Interaction_T2_3053",
+      "same_token_count": true,
+      "same_rgb_sequence": false,
+      "same_input_ids": true,
+      "same_attention_mask": true,
+      "same_image_grid_thw": true,
+      "same_pixel_values": false
+    },
+    {
+      "qid": "Interaction_T2_1017",
+      "same_token_count": true,
+      "same_rgb_sequence": false,
+      "same_input_ids": true,
+      "same_attention_mask": true,
+      "same_image_grid_thw": true,
+      "same_pixel_values": false
+    },
+    {
+      "qid": "Interaction_T2_1018",
+      "same_token_count": true,
+      "same_rgb_sequence": false,
+      "same_input_ids": true,
+      "same_attention_mask": true,
+      "same_image_grid_thw": true,
+      "same_pixel_values": false
+    },
+    {
+      "qid": "Interaction_T1_4528",
+      "same_token_count": true,
+      "same_rgb_sequence": false,
+      "same_input_ids": true,
+      "same_attention_mask": true,
+      "same_image_grid_thw": true,
+      "same_pixel_values": false
+    },
+    {
+      "qid": "Interaction_T1_4526",
+      "same_token_count": true,
+      "same_rgb_sequence": false,
+      "same_input_ids": true,
+      "same_attention_mask": true,
+      "same_image_grid_thw": true,
+      "same_pixel_values": false
+    },
+    {
+      "qid": "Interaction_T1_1952",
+      "same_token_count": true,
+      "same_rgb_sequence": false,
+      "same_input_ids": true,
+      "same_attention_mask": true,
+      "same_image_grid_thw": true,
+      "same_pixel_values": false
+    },
+    {
+      "qid": "Interaction_T1_1951",
+      "same_token_count": true,
+      "same_rgb_sequence": false,
+      "same_input_ids": true,
+      "same_attention_mask": true,
+      "same_image_grid_thw": true,
+      "same_pixel_values": false
+    },
+    {
+      "qid": "Feasibility_T2_402",
+      "same_token_count": true,
+      "same_rgb_sequence": false,
+      "same_input_ids": true,
+      "same_attention_mask": true,
+      "same_image_grid_thw": true,
+      "same_pixel_values": false
+    },
+    {
+      "qid": "Feasibility_T2_400",
+      "same_token_count": true,
+      "same_rgb_sequence": false,
+      "same_input_ids": true,
+      "same_attention_mask": true,
+      "same_image_grid_thw": true,
+      "same_pixel_values": false
+    },
+    {
+      "qid": "Interaction_T1_3792",
+      "same_token_count": true,
+      "same_rgb_sequence": false,
+      "same_input_ids": true,
+      "same_attention_mask": true,
+      "same_image_grid_thw": true,
+      "same_pixel_values": false
+    },
+    {
+      "qid": "Interaction_T1_3790",
+      "same_token_count": true,
+      "same_rgb_sequence": false,
+      "same_input_ids": true,
+      "same_attention_mask": true,
+      "same_image_grid_thw": true,
+      "same_pixel_values": false
+    }
+  ]
+}

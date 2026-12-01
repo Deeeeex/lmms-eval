@@ -54,6 +54,10 @@ python "$KIT/gpu/verify_weights.py" "$MODEL_ID" "$REVISION" "$MODEL_DIR"
 python "$KIT/gpu/run_model.py" --payload "$WORK/panels/payload" --model-dir "$MODEL_DIR" \
   --model-id "$MODEL_ID" --revision "$REVISION" --dtype bfloat16 --output "$WORK/gpu"
 python "$KIT/score_pairs.py" --inputs "$WORK/panels/payload/requests.jsonl" --gpu "$WORK/gpu/predictions.jsonl" --out "$WORK/scores"
+# Validate the archived run against the reconstructed rows and published tokenizer.
+python "$KIT/gpu/accept_results.py" "$WORK/panels/payload/requests.jsonl" "$KIT/results/gpu/environment.json" \
+  "$KIT/results/gpu/predictions.jsonl" "$KIT/gpu/published-weights.json" "$WORK/acceptance.json" \
+  --tokenizer-json "$MODEL_DIR/tokenizer.json"
 ```
 
 For the public CLI, serve the smaller Qwen model locally with Transformers 5.17.0 and its serving dependencies. From the same shell, wait for the initialized service before launching the CLI.
